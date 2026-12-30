@@ -3,6 +3,7 @@
 A beginner-friendly notes app built with React and Vite.
 
 ## Features
+
 - Create notes with a title and content
 - Edit and delete notes
 - Search by title or content
@@ -12,10 +13,12 @@ A beginner-friendly notes app built with React and Vite.
 - Empty-state and note count
 
 ## Requirements
+
 - Node.js (LTS recommended)
 - npm
 
 ## Run locally
+
 1. Extract the ZIP file.
 2. Open the `notes-app` folder in VS Code.
 3. Open the terminal in that folder.
@@ -29,12 +32,14 @@ A beginner-friendly notes app built with React and Vite.
 5. Open the local URL printed in the terminal (usually http://localhost:5173).
 
 ## Create a production build
+
 ```bash
 npm run build
 npm run preview
 ```
 
 ## Project structure
+
 ```text
 notes-app/
 ├── public/
@@ -53,4 +58,7 @@ notes-app/
 ```
 
 ## Local Storage note
+
 Notes are stored in the current browser using the key `my-notes-app`. They remain after refreshing the page, but they do not automatically sync to another browser or device. Clearing browser site data can remove them.
+
+# notes-app
